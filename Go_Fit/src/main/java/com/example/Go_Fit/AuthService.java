@@ -18,6 +18,7 @@ public class AuthService {
         this.jwtService = jwtService;
     }
 
+    // Регистрация нового пользователя
     public void register(String name, String email, String password) {
         if (userDataRepository.findByEmail(email).isPresent()) {
             throw new RuntimeException("Пользователь с таким email уже существует");
@@ -32,6 +33,7 @@ public class AuthService {
         userDataRepository.save(user);
     }
 
+    // Вход пользователя
     public String login(String email, String password) {
         UserData user = userDataRepository.findByEmail(email)
                 .orElseThrow(() -> new RuntimeException("Пользователь не найден"));

@@ -7,5 +7,6 @@ import java.util.UUID;
 
 
 public interface UserDataRepository extends JpaRepository<UserData, UUID> {
+    // Поиск пользователя по email
     Optional<UserData> findByEmail(String email);
 }

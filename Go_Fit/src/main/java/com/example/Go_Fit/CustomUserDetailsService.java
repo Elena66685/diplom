@@ -16,6 +16,7 @@ public class CustomUserDetailsService implements UserDetailsService {
         this.userDataRepository = userDataRepository;
     }
 
+    // Метод вызывается Spring Security при проверке токена
     @Override
     public UserDetails loadUserByUsername(String email) {
         UserData user = userDataRepository.findByEmail(email)

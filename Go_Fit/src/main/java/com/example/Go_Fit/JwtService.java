@@ -13,6 +13,7 @@ public class JwtService {
 
     private static final String SECRET_KEY = "etyfjsfxzsdzt4335368cbsxcfs7r4984nkksdlvdh56";
 
+    // Создание токена для указанного email
     public String generateToken(String email){
         return Jwts.builder()
                 .subject(email)
@@ -23,11 +24,13 @@ public class JwtService {
     }
 
 
+    // Превращает строку SECRET_KEY в объект SecretKey для подписи
     private SecretKey getSigningKey(){
         return Keys.hmacShaKeyFor(SECRET_KEY.getBytes());
     }
 
 
+    // Извлекает email из токена, при неверной подписи выбрасывает исключение
     public String extractEmail(String token){
         return Jwts.parser()
                 .verifyWith(getSigningKey())
@@ -38,6 +41,7 @@ public class JwtService {
     }
 
 
+    // Проверяет, что токен валиден для данного email и не истек
     public boolean isTokenValid(String token, String email) {
         try {
             String extractedEmail = extractEmail(token);
@@ -48,6 +52,7 @@ public class JwtService {
     }
 
 
+    // Проверяет, истек ли срок действия токена
     private boolean isTokenExpired(String token) {
         Date expiration = Jwts.parser()
                 .verifyWith(getSigningKey())

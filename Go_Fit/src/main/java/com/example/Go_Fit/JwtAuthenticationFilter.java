@@ -24,6 +24,7 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
         this.userDetailsService = userDetailsService;
     }
 
+    // Проверяем токен и кладем пользователя в SecurityContext
     @Override
     protected void doFilterInternal(HttpServletRequest request,
                                     HttpServletResponse response,

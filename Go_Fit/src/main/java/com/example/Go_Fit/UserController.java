@@ -15,6 +15,7 @@ public class UserController {
         this.userDataRepository = userDataRepository;
     }
 
+    //возвращает профиль текущего пользователя
     @GetMapping("/profile")
     public UserData getProfile(Authentication authentication) {
         String email = authentication.getName();

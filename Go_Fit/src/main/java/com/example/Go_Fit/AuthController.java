@@ -13,6 +13,7 @@ public class AuthController {
         this.authService = authService;
     }
 
+    //регистрация пользователя
     @PostMapping("/register")
     public String register(@RequestBody Map<String, String> body) {
         authService.register(
@@ -23,6 +24,7 @@ public class AuthController {
         return "Пользователь успешно зарегистрирован";
     }
 
+    //вход пользователя
     @PostMapping("/login")
     public Map<String, String> login(@RequestBody Map<String, String> body) {
         String token = authService.login(
