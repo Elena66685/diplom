@@ -1,4 +1,4 @@
-package com.example.Go_Fit;
+package com.example.Go_Fit.dto;
 
 import lombok.Data;
 

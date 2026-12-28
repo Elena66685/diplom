@@ -1,4 +1,4 @@
-package com.example.Go_Fit;
+package com.example.Go_Fit.entity;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;

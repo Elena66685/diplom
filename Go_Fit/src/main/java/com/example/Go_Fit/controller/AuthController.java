@@ -1,5 +1,6 @@
-package com.example.Go_Fit;
+package com.example.Go_Fit.controller;
 
+import com.example.Go_Fit.service.AuthService;
 import org.springframework.web.bind.annotation.*;
 import java.util.Map;
 

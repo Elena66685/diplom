@@ -1,5 +1,6 @@
-package com.example.Go_Fit;
+package com.example.Go_Fit.service;
 
+import com.example.Go_Fit.entity.UserData;
 import org.springframework.stereotype.Service;
 
 @Service

@@ -1,5 +1,7 @@
-package com.example.Go_Fit;
+package com.example.Go_Fit.service;
 
+import com.example.Go_Fit.entity.UserData;
+import com.example.Go_Fit.repository.UserDataRepository;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;

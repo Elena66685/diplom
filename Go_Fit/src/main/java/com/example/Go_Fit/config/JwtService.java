@@ -1,8 +1,7 @@
-package com.example.Go_Fit;
+package com.example.Go_Fit.config;
 
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;
-import org.springframework.context.annotation.Bean;
 import org.springframework.stereotype.Service;
 
 import javax.crypto.SecretKey;

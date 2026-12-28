@@ -1,5 +1,6 @@
-package com.example.Go_Fit;
+package com.example.Go_Fit.security;
 
+import com.example.Go_Fit.config.JwtService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

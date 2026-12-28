@@ -1,5 +1,9 @@
-package com.example.Go_Fit;
+package com.example.Go_Fit.controller;
 
+import com.example.Go_Fit.service.CalorieCalculator;
+import com.example.Go_Fit.dto.ProfileUpdateRequest;
+import com.example.Go_Fit.entity.UserData;
+import com.example.Go_Fit.repository.UserDataRepository;
 import org.springframework.security.core.Authentication;
 import org.springframework.web.bind.annotation.*;
 
